@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binary Search</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>Binary Search</h1>
+    <p>
+        Binary Search is an efficient algorithm used to find the position of a target element 
+        in a <b>sorted array</b>. It works by repeatedly dividing the search interval in half 
+        until the target value is found or the interval becomes empty.
+    </p>
+    <h2>Question 1 : Binary search </h2>
+    <h4>Binary Search is a fast method to find an element in a sorted list. Instead of checking every value one by one, it divides the list into halves repeatedly. First, the middle element is compared with the target. If it matches, the search ends. If the target is smaller, the search continues in the left half; if larger, in the right half. This “divide and conquer” approach greatly reduces the number of comparisons, making binary search much faster than linear search, especially for large datasets.</h4>
+    <img src="bS.jpg" alt="Binary Search Illustration" width="500" height="500">
+
+<h2>Question 2 : Peak index in a mountain array </h2>
+<h4>In a mountain array, elements first increase to a peak and then decrease. To find the peak index efficiently, we use binary search. We check the middle element: if it’s smaller than the next one, the peak lies on the right; otherwise, it lies on the left or at mid. This process continues until the start and end pointers meet. The point where both merge is the peak index. This binary search approach helps find the maximum element quickly without scanning every index.</h4>
+    <img src="Peak index.png" alt="Binary Search Illustration" width="500" height="500">
+
+<h2>Question 3 : Valid perfect square</h2>
+<h4>To check if a number is a perfect square, we can use binary search instead of calculating square roots directly. We search for a number whose square equals the target. Start from 1 to the target number; find the mid, and compare mid² with the target. If it matches, it’s a perfect square.
+     If mid² is less, move right; if more, move left. This approach avoids floating-point errors and finds the answer efficiently in O(log n) time.</h4>
+    <img src="perfect square.png" alt="Binary Search Illustration" width="500" height="500">
+
+<h2>Question 4 : Arranging coins </h2>
+<h4>In this problem, we need to find how many complete rows of coins can be formed using a given number of coins. We can treat this as a binary search problem where we search for the maximum row number k such that k*(k+1)/2 ≤ n. Using binary search between 1 and n, we check if the mid value satisfies this condition. If yes, move right; otherwise, move left. 
+    This method avoids loops and gives the result efficiently in logarithmic time.</h4>
+    <img src="arranging coin.png" alt="Binary Search Illustration" width="500" height="500">
+
+<h2>Question 5 : Find smallest letter greater than target </h2>
+<h4>Given a sorted list of letters, we need to find the smallest letter greater than a given target. Using binary search, we check the middle letter: if it’s greater than the target, we move left to find a smaller valid letter; otherwise, we move right. The search continues until pointers meet. If no letter is greater, the first letter of the list is returned due to wrap-around behavior. 
+    This approach makes finding the correct letter fast and effective</h4>
+    <img src="smallest greater than target.png" alt="Binary Search Illustration" width="500" height="500">
+
+</body>
+</html>
